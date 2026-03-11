@@ -1,0 +1,12 @@
+{
+  "image_id": 0,
+  "output_image_name": "blurred_image_of_a_dog",
+  "transformation_type": "gaussianBlurImage",
+  "args": {
+    "kernel_size": [
+      5,
+      5
+    ],
+    "sigma": 10
+  }
+}

@@ -1,0 +1,23 @@
+# Output
+output/
+
+# IDE
+.idea/
+
+# Claude Code
+.claude/
+
+# Tox / test environments
+.tox/
+
+# Pytest cache
+.pytest_cache/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Legacy paths (no longer used)
+/pictures
+/Junk/

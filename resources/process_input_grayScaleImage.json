@@ -1,0 +1,6 @@
+{
+  "image_id": 3,
+  "output_image_name": "transformed_image",
+  "transformation_type": "grayScale",
+  "args": {}
+}
